@@ -1,0 +1,5 @@
+- JavaScript
+- HTML
+- CSS
+- PHP
+- XAMPP (para la administración de la base de datos)
