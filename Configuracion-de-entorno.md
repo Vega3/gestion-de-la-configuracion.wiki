@@ -34,4 +34,12 @@ Abre tu navegador web y accede a http://localhost o http://127.0.0.1. Si ves la 
 
 ## Proceso de clonacion del repositorio
 
--Obten la url del repositorio:
+-Obten la url del repositorio `https://github.com/Vega3/gestion-de-la-configuracion.git`
+
+-Abre la terminal (o Git Bash en Windows)
+
+-Navega a la carpeta de destino: Puedes hacerlo usando el comando cd para navegar a la ubicacion donde 
+deseas clonar el repositorio.  `cd ~/Documentos   # Cambia esta ruta a la ubicación deseada`
+
+-Clona el repositorio: En la terminal, utiliza el comando `git clone` seguido de la url que copiaste anteriormente. `git clone https://github.com/Vega3/gestion-de-la-configuracion.git`
+
