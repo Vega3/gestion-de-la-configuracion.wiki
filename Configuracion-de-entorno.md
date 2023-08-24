@@ -30,3 +30,8 @@ En el XAMPP Control Panel, verás una lista de servicios como Apache, MySQL, etc
 
 -Prueba tu Instalación:
 Abre tu navegador web y accede a http://localhost o http://127.0.0.1. Si ves la página de inicio de XAMPP, ¡tu instalación fue exitosa!
+
+
+## Proceso de clonacion del repositorio
+
+-Obten la url del repositorio:
