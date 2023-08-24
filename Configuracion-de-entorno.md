@@ -6,7 +6,7 @@
 
 ## Proceso de instalacion XAMPP
 -Descarga XAMPP:
-Ve al sitio web oficial de XAMPP (https://www.apachefriends.org/) y descarga la versión adecuada para tu sistema operativo (Windows en este caso).
+Ve al sitio web oficial de XAMPP ([link](https://www.apachefriends.org/)) y descarga la versión adecuada para tu sistema operativo (Windows en este caso).
 
 -Ejecuta el Instalador:
 Una vez descargado, ejecuta el archivo de instalación que descargaste. Es posible que aparezcan ventanas emergentes de seguridad; asegúrate de permitir que el instalador continúe.
