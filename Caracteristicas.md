@@ -1,0 +1,4 @@
+- Calculadora web básica que permite realizar operaciones matemáticas simples como suma, resta, multiplicación y división.
+- Sistema de autenticación de usuarios con opciones de registro e inicio de sesión.
+- Almacenamiento seguro de credenciales de usuario utilizando técnicas de encriptación en la base de datos.
+- Interfaz de usuario intuitiva y agradable gracias a la combinación de HTML y CSS.
