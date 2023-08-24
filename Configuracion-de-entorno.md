@@ -6,7 +6,7 @@
 
 ## Proceso de instalacion XAMPP
 -Descarga XAMPP:
-Ve al sitio web oficial de XAMPP ([link](https://www.apachefriends.org/)) y descarga la versión adecuada para tu sistema operativo (Windows en este caso).
+Ve al sitio web oficial de XAMPP ([Link de instalacion](https://www.apachefriends.org/)) y descarga la versión adecuada para tu sistema operativo.
 
 -Ejecuta el Instalador:
 Una vez descargado, ejecuta el archivo de instalación que descargaste. Es posible que aparezcan ventanas emergentes de seguridad; asegúrate de permitir que el instalador continúe.
@@ -27,7 +27,7 @@ Luego de configurar los componentes y la carpeta de instalación, simplemente si
 Una vez que la instalación esté completa, abre el XAMPP Control Panel. Puedes hacerlo desde el menú Inicio o buscándolo en tu computadora. Este panel te permitirá iniciar y detener los servicios de Apache, MySQL y otros componentes.
 
 -Inicia los Servicios:
-En el XAMPP Control Panel, verás una lista de servicios como Apache, MySQL, FileZilla (si está instalado), etc. Haz clic en "Start" o "Iniciar" junto a los servicios que deseas activar.
+En el XAMPP Control Panel, verás una lista de servicios como Apache, MySQL, etc. Haz clic en "Start" o "Iniciar" junto a los servicios que deseas activar.
 
 -Prueba tu Instalación:
 Abre tu navegador web y accede a http://localhost o http://127.0.0.1. Si ves la página de inicio de XAMPP, ¡tu instalación fue exitosa!
